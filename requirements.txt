@@ -1,0 +1,11 @@
+# in this file you can specify dependencies using the following used in the projectes:
+# package==version 
+Flask
+pandas
+scikit-learn==1.0.2
+numpy
+matplotlib
+gunicorn
+
+# you can install all dependencies using the command:
+# pip install -r requirements.txt
