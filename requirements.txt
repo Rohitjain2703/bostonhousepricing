@@ -5,6 +5,7 @@ pandas
 scikit-learn==1.0.2
 numpy
 matplotlib
+seaborn
 gunicorn
 
 # you can install all dependencies using the command:
